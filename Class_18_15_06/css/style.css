@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header .hed h1{
+    background-color: blueviolet;    
+    display: inline;    
+}
+header .hed h1:hover{
+    background-color: brown;
+    font-size: 40px;
+    color: rgb(255, 255, 255);
+}
+header .hed{
+    text-align: center;
+}
+
+.hed{    
+    height: 70px;
+    background-color: aqua;
+}
+
+.myNav{    
+    height: 70px;
+    background-color: rgb(98, 70, 175);
+    align-content: center;   
+    text-align: center; 
+}
+
+/* Sidebar Container */
+side{
+    width: 250px;
+    height: 100vh;  /* Full viewport height */
+    background-color: bisque;
+    position: fixed; /* Keeps sidebar pinned while scrolling */
+    top: 0;
+    left: 0;
+    padding-top: 20px;
+}
+
+/* Navigation Links Layout */
+.aside ul{
+    list-style: none;
+}
+
+.aside ul li a{
+    display: block; /* Makes the entire row clickable */
+    color: #123;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: all 0.3s ease; /* Smooth hover transition */
+}
+
+/* Main Content Adjustments */
+main{
+    margin-left: 250px; /* Must equal the sidebar width to avoid overlap */
+    padding: 40px;
+    width: calc(100% - 250px);
+}
